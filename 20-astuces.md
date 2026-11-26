@@ -52,3 +52,14 @@ Pour limiter le contenu (p.ex. à 1440px) et le centrer, voici un autre style CS
 }
 </style>
 ```
+
+## Copier-coller
+
+Quand on copie un élément dans Framer, on ne peut le coller que dans Framer. Le contenu est pourtant bien dans le presse-papiers, caché sous un format que les autres logiciels ne lisent pas.
+
+Cette petite page web permet :
+– de voir ce qu'il y a dans une copie Framer (textes, images, icônes SVG) ;
+– d'enregistrer des copies dans une bibliothèque, puis de les recoller dans Framer ;
+– de les exporter dans un petit fichier, à envoyer à quelqu'un d'autre.
+
+Page pour utilisation directe: [https://cours-web.ch/framer-copypasta/](https://cours-web.ch/framer-copypasta/)
